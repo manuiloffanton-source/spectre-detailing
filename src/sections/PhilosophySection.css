@@ -1,0 +1,215 @@
+.philosophy {
+  position: relative;
+  background-color: var(--color-obsidian);
+  padding-block: var(--section-pad-y);
+  border-top: 1px solid var(--line-dark);
+}
+
+.philosophy__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding-bottom: clamp(2.5rem, 5vw, 4.5rem);
+  border-bottom: 1px solid var(--line-dark);
+}
+
+.philosophy__code {
+  font-size: var(--text-micro);
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--color-titanium-muted);
+}
+
+/* Asymmetric Magazine Typography */
+.philosophy__statement-wrap {
+  position: relative;
+  padding-top: clamp(2.5rem, 5vw, 4.5rem);
+  padding-bottom: clamp(3rem, 6vw, 5.5rem);
+}
+
+.philosophy__statement {
+  font-family: var(--font-serif);
+  font-size: var(--text-monument);
+  font-weight: 300;
+  line-height: 0.94;
+  letter-spacing: var(--track-tight);
+  color: var(--color-ivory);
+}
+
+.philosophy__line {
+  display: block;
+}
+
+.philosophy__line--offset {
+  padding-left: clamp(0rem, 12vw, 13rem);
+  font-style: italic;
+  color: rgba(238, 237, 233, 0.9);
+}
+
+.philosophy__line--end {
+  padding-left: clamp(0rem, 4vw, 4.5rem);
+}
+
+/* Asymmetric Editorial Spread */
+.philosophy__spread {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: clamp(1.5rem, 3vw, 2.75rem);
+  align-items: start;
+}
+
+.philosophy__primary-figure {
+  grid-column: 1 / 7;
+  position: relative;
+}
+
+.philosophy__primary-frame {
+  aspect-ratio: 3 / 4;
+  width: 100%;
+}
+
+.philosophy__caption {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 1rem;
+  padding-top: 0.85rem;
+  border-top: 1px solid var(--line-dark);
+  font-size: var(--text-micro);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-titanium-muted);
+}
+
+.philosophy__editorial-col {
+  grid-column: 8 / 13;
+  display: flex;
+  flex-direction: column;
+  gap: clamp(2.5rem, 5vw, 4.5rem);
+  padding-top: clamp(0rem, 5vw, 5.5rem);
+}
+
+.philosophy__manifesto {
+  padding-left: clamp(1rem, 2.5vw, 2rem);
+  border-left: 1px solid var(--line-dark);
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.philosophy__lead {
+  font-family: var(--font-serif);
+  font-size: clamp(1.5rem, 2.2vw, 2.15rem);
+  font-weight: 300;
+  line-height: 1.24;
+  color: var(--color-ivory);
+}
+
+.philosophy__detail-figure {
+  width: 82%;
+  margin-left: auto;
+}
+
+.philosophy__detail-frame {
+  aspect-ratio: 4 / 5;
+  width: 100%;
+}
+
+.philosophy__pillars {
+  grid-column: 1 / 13;
+  margin-top: clamp(3rem, 6vw, 5.5rem);
+  padding-top: clamp(2rem, 4vw, 3.25rem);
+  border-top: 1px solid var(--line-dark);
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1.5rem, 3.5vw, 3rem);
+}
+
+.philosophy__pillar {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.philosophy__pillar-num {
+  font-family: var(--font-serif);
+  font-size: 1.35rem;
+  font-style: italic;
+  color: var(--color-titanium);
+}
+
+.philosophy__pillar-title {
+  font-family: var(--font-sans);
+  font-size: var(--text-micro);
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--color-ivory);
+}
+
+.philosophy__pillar-text {
+  font-size: 0.9375rem;
+  line-height: 1.65;
+  color: var(--color-titanium);
+}
+
+@media (max-width: 991px) {
+  .philosophy__primary-figure {
+    grid-column: 1 / 8;
+  }
+
+  .philosophy__editorial-col {
+    grid-column: 8 / 13;
+    padding-top: 2rem;
+  }
+
+  .philosophy__detail-figure {
+    width: 100%;
+  }
+}
+
+@media (max-width: 767px) {
+  .philosophy__code {
+    display: none;
+  }
+
+  .philosophy__statement {
+    font-size: clamp(2.45rem, 11vw, 3.5rem);
+  }
+
+  .philosophy__line--offset {
+    padding-left: 1.5rem;
+  }
+
+  .philosophy__line--end {
+    padding-left: 0;
+  }
+
+  .philosophy__spread {
+    grid-template-columns: 1fr;
+    gap: 2.25rem;
+  }
+
+  .philosophy__primary-figure,
+  .philosophy__editorial-col,
+  .philosophy__pillars {
+    grid-column: 1 / -1;
+  }
+
+  .philosophy__editorial-col {
+    padding-top: 0;
+    gap: 2.25rem;
+  }
+
+  .philosophy__detail-figure {
+    width: 78%;
+    margin-left: auto;
+  }
+
+  .philosophy__pillars {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+  }
+}

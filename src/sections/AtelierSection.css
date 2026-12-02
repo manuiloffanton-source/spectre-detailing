@@ -1,0 +1,235 @@
+.atelier {
+  position: relative;
+  background-color: var(--color-ivory);
+  color: var(--color-obsidian);
+  padding-top: var(--section-pad-y);
+  padding-bottom: calc(3rem + env(safe-area-inset-bottom, 0px));
+  border-top: 1px solid var(--line-light);
+}
+
+.atelier__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding-bottom: clamp(2rem, 4vw, 3.25rem);
+  border-bottom: 1px solid var(--line-light);
+}
+
+.atelier__meta-code {
+  font-size: var(--text-micro);
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--color-concrete);
+}
+
+/* Light Architectural Showcase Composition */
+.atelier__hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+  gap: clamp(2rem, 5vw, 5rem);
+  align-items: end;
+  padding-block: clamp(2.5rem, 5vw, 4.5rem);
+}
+
+.atelier__headline {
+  font-family: var(--font-serif);
+  font-size: var(--text-monument);
+  font-weight: 300;
+  line-height: 0.95;
+  letter-spacing: var(--track-tight);
+  color: var(--color-obsidian);
+}
+
+.atelier__headline em {
+  font-style: italic;
+}
+
+.atelier__copy-block {
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+  padding-left: clamp(0rem, 2.5vw, 2.25rem);
+  border-left: 1px solid var(--line-light);
+}
+
+.atelier__text {
+  max-width: 44ch;
+  font-size: var(--text-lead);
+  font-weight: 300;
+  line-height: 1.65;
+  color: var(--color-concrete);
+}
+
+.atelier__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.atelier__studio-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border: 1px solid var(--line-light);
+  background-color: var(--color-ivory-surface);
+}
+
+.atelier__studio-frame picture,
+.atelier__studio-frame img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 54%;
+}
+
+.atelier__details-strip {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1.5rem, 3vw, 2.5rem);
+  padding-block: clamp(2.25rem, 4.5vw, 3.5rem);
+  border-bottom: 1px solid var(--line-light);
+}
+
+.atelier__detail-label {
+  display: block;
+  font-size: var(--text-micro);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--color-concrete);
+  margin-bottom: 0.6rem;
+}
+
+.atelier__detail-value {
+  font-family: var(--font-serif);
+  font-size: clamp(1.35rem, 1.9vw, 1.75rem);
+  font-weight: 400;
+  line-height: 1.25;
+  color: var(--color-obsidian);
+}
+
+.atelier__detail-sub {
+  margin-top: 0.35rem;
+  font-size: 0.875rem;
+  color: var(--color-concrete);
+  line-height: 1.55;
+}
+
+/* Minimal Architectural Footer */
+.site-footer {
+  padding-top: clamp(2.5rem, 4.5vw, 3.75rem);
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+  gap: 2.5rem;
+  align-items: start;
+}
+
+.site-footer__brand-col {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.site-footer__disclaimer {
+  max-width: 56ch;
+  font-size: 0.8125rem;
+  line-height: 1.65;
+  color: var(--color-concrete);
+}
+
+.site-footer__nav-col {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 1.5rem;
+}
+
+.site-footer__links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 1.5rem;
+}
+
+.site-footer__link {
+  font-size: var(--text-micro);
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-obsidian);
+  opacity: 0.76;
+  transition: opacity var(--duration-fast) ease;
+}
+
+.site-footer__link:hover {
+  opacity: 1;
+}
+
+.site-footer__bottom {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--line-light);
+  font-size: 0.6875rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-concrete);
+}
+
+@media (max-width: 991px) {
+  .atelier__hero-grid {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+  }
+
+  .atelier__copy-block {
+    padding-left: 0;
+    border-left: 0;
+  }
+
+  .atelier__details-strip {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+  }
+
+  .site-footer {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .site-footer__nav-col {
+    align-items: flex-start;
+  }
+
+  .site-footer__links {
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 767px) {
+  .atelier__meta-code {
+    display: none;
+  }
+
+  .atelier__headline {
+    font-size: clamp(2.45rem, 11vw, 3.5rem);
+  }
+
+  .atelier__actions {
+    flex-direction: column;
+  }
+
+  .atelier__actions .arch-btn {
+    width: 100%;
+  }
+
+  .atelier__studio-frame {
+    aspect-ratio: 4 / 3;
+  }
+}
